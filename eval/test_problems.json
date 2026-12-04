@@ -1,0 +1,92 @@
+[
+  {
+    "id": "prob_01",
+    "name": "Linear Equation - Correct",
+    "type": "correct",
+    "lines": ["2*x + 4 = 10", "2*x = 6", "x = 3"]
+  },
+  {
+    "id": "prob_02",
+    "name": "Arithmetic Distribution - Correct",
+    "type": "correct",
+    "lines": ["2*(x + 3) = 14", "2*x + 6 = 14", "2*x = 8", "x = 4"]
+  },
+  {
+    "id": "prob_03",
+    "name": "Quadratic Factorization - Correct",
+    "type": "correct",
+    "lines": ["x**2 - 5*x + 6 = 0", "(x - 2)*(x - 3) = 0"]
+  },
+  {
+    "id": "prob_04",
+    "name": "Power Rule Derivative - Correct",
+    "type": "correct",
+    "lines": ["x**3 + 2*x**2 - 5*x", "3*x**2 + 4*x - 5"]
+  },
+  {
+    "id": "prob_05",
+    "name": "Basic Integral - Correct",
+    "type": "correct",
+    "lines": ["integrate(3*x**2 + 2*x, x)", "x**3 + x**2"]
+  },
+  {
+    "id": "prob_06",
+    "name": "Linear Equation - Planted Sign Error",
+    "type": "planted_mistake_step_2",
+    "lines": ["3*x - 9 = 0", "3*x = 9", "x = -3"]
+  },
+  {
+    "id": "prob_07",
+    "name": "Derivative Power Rule - Planted Mistake",
+    "type": "planted_mistake",
+    "lines": ["x**3 + 2*x", "2*x**2 + 2"]
+  },
+  {
+    "id": "prob_08",
+    "name": "Distribution - Forgot Second Term",
+    "type": "planted_mistake",
+    "lines": ["3*(x + 4) = 15", "3*x + 4 = 15"]
+  },
+  {
+    "id": "prob_09",
+    "name": "Quadratic Sign Slip",
+    "type": "planted_mistake",
+    "lines": ["x**2 - 9 = 0", "(x - 3)*(x - 3) = 0"]
+  },
+  {
+    "id": "prob_10",
+    "name": "Simple Arithmetic Slip",
+    "type": "planted_mistake_step_2",
+    "lines": ["2*x + 4 = 10", "2*x = 6", "x = 4"]
+  },
+  {
+    "id": "prob_11",
+    "name": "Messy Implicit Multiplication - Correct",
+    "type": "messy",
+    "lines": ["5x + 15 = 20", "5x = 5", "x = 1"]
+  },
+  {
+    "id": "prob_12",
+    "name": "Messy Caret Exponent Syntax - Correct",
+    "type": "messy",
+    "lines": ["x^2 - 4 = 0", "(x - 2)(x + 2) = 0"]
+  },
+  {
+    "id": "prob_13",
+    "name": "Messy Spaces and Unary Minus - Correct",
+    "type": "messy",
+    "lines": [" -2*x + 8 = 2 ", " -2*x = -6 ", "x = 3"]
+  },
+  {
+    "id": "prob_14",
+    "name": "Messy En-Dash Minus Sign - Correct",
+    "type": "messy",
+    "lines": ["4*x – 12 = 0", "4*x = 12", "x = 3"]
+  },
+  {
+    "id": "prob_15",
+    "name": "Messy Multi-Step Linear - Correct",
+    "type": "messy",
+    "lines": ["7*x - 3 = 2*x + 12", "5*x - 3 = 12", "5*x = 15", "x = 3"]
+  }
+]

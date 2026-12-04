@@ -1,0 +1,36 @@
+@import "tailwindcss";
+@import "@fontsource/caveat/400.css";
+@import "@fontsource/caveat/600.css";
+
+:root {
+  --paper-bg: #FBF9F2;
+  --ruled-line: #E5DFC9;
+  --margin-line: #D9483B;
+  --ink-color: #1A1F2C;
+  --pencil-red: #D93829;
+  --ghost-ink: #8A92A0;
+}
+
+body {
+  font-family: 'Newsreader', Georgia, serif;
+  background-color: var(--paper-bg);
+}
+
+.font-handwriting {
+  font-family: 'Caveat', cursive;
+}
+
+.font-serif-editorial {
+  font-family: 'Newsreader', Georgia, serif;
+}
+
+/* Notebook ruled background */
+.notebook-ruled-pattern {
+  background-image: linear-gradient(to bottom, transparent 31px, var(--ruled-line) 32px);
+  background-size: 100% 32px;
+}
+
+/* Notebook red margin vertical line */
+.notebook-vertical-margin {
+  border-right: 1.5px solid var(--margin-line);
+}
