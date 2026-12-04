@@ -1,4 +1,6 @@
-const API_BASE = 'http://localhost:8000';
+const API_BASE =
+  import.meta.env.VITE_API_BASE ||
+  (import.meta.env.DEV ? 'http://localhost:8000' : '/api');
 
 export interface PerceiveLineResult {
   id: string;
